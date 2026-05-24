@@ -11,4 +11,11 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 3. ¿Por qué la accesibilidad también es una forma de inclusión digital?
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
-Respuesta:
+Respuesta:No se debe compartir cualquier información sin verificar porque las noticias falsas o sacadas de contexto pueden generar pánico, odio o decisiones equivocadas que afectan a personas reales.
+La verificación responsable ayuda a proteger a una comunidad porque actúa como un filtro que evita la propagación de mentiras, fortalece la confianza entre sus miembros y promueve una convivencia más sana y respetuosa.
+Por otro lado, la accesibilidad también es una forma de inclusión digital porque garantiza que todas las personas, independientemente de sus capacidades físicas o cognitivas, puedan acceder a la información y participar activamente en entornos digitales.
+Un sitio web accesible no solo es justo, sino que amplía la voz de quienes históricamente han sido excluidos de espacios digitales.
+El formulario "Participa" se relaciona con la participación ciudadana porque permite a las personas expresar sus opiniones, reportar problemas o proponer soluciones de manera organizada y directa, convirtiendo a cada ciudadano en un agente activo.
+Así, la verificación, la accesibilidad y la participación son tres pilares que construyen comunidades digitales más responsables, justas y democráticas.
+En conclusión, informarse bien, diseñar para todos y abrir canales de opinión son acciones concretas para fortalecer la convivencia digital.
+Cuidar lo que compartimos es cuidar a los demás.
